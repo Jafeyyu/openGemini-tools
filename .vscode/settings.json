@@ -1,0 +1,8 @@
+{
+  "go.goroot": "D:/Development/go1.24.9",
+  "go.gopath": "D:/Development/go1.24.9/GoPath",
+  "go.toolsGopath": "D:/Development/go1.24.9/GoPath",
+  "go.delveConfig": {
+    "path": "D:/Development/go1.24.9/GoPath/bin"
+  }
+}
